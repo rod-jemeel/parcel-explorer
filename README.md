@@ -16,6 +16,8 @@ Parcel Explorer is a local-first workspace for researching Brooklyn tax lots. Se
 
 Select two neighboring Brooklyn lots and compare their records side by side. The video includes a previously recorded Ask AI response and verifies a cited permit in the property timeline.
 
+https://github.com/user-attachments/assets/45d596b1-6dca-46de-97ad-654813b7f2c9
+
 [Download the two-lot comparison MP4](docs/media/two-lot-comparison.mp4?raw=true)
 
 ## The research workflow
